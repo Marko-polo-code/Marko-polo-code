@@ -1,32 +1,50 @@
-
 <div align="center">
-  <a><img src="https://media.giphy.com/media/O705KMKzMkVEvKh3Tz/giphy.gif" width="800px"></a>
-  <h3 align="center">A passionate fullstack developer</h3>
+
+# Hi, I'm Mark 👋
+
+**Software Engineer · Berlin**
+
+I moved into engineering from talent acquisition and business development, and I enjoy building products people actually use.<br/>
+Full-stack with JavaScript/TypeScript, React, Ruby on Rails and Node.js.
+
+[![Website](https://img.shields.io/badge/Website-marko--polo--code.github.io-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marko-polo-code.github.io/profilewebsite/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-markmuller--engineer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/markmuller-engineer/)
+[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mark.muller.code@gmail.com)
+
 </div>
 
-<h3 align="left">My current projects:</h3>
+---
 
-- 🔭 I’m currently working on **Greenpath** - the eco-friendly habit tracker.
+### 🛠️ Tech stack
 
-- 🌱 I’m currently learning **Javascript, Ruby and Python**
+**Frontend**
 
-- 👯 I’m looking to collaborate on **Friend-it** - a flat swaping application 
+[![Frontend](https://skillicons.dev/icons?i=html,css,sass,js,ts,react&perline=8)](https://skillicons.dev)
 
-- 📫 How to reach me **mark.muller.code@gmail.com**
+**Backend & data**
 
-<h5>Github badges</h5>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=marko-polo-code&label=Profile%20views&color=0e75b6&style=flat" alt="marko-polo-code" /> </p>
+[![Backend](https://skillicons.dev/icons?i=ruby,rails,nodejs,python,postgres,mysql,docker,aws&perline=8)](https://skillicons.dev)
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=marko-polo-code" alt="marko-polo-code" /></a> </p>
+---
 
-<h5 align="left">CodeWars badge</h5>
-<p align="left"> <a href="https://www.codewars.com/users/marko-polo-code/badges/large"><img src="https://www.codewars.com/users/marko-polo-code/badges/large" alt="marko-polo-code" /></a> </p>
+### 🚀 Featured projects
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://rubyonrails.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> </p>
+| Project | What it is | Built with |
+| --- | --- | --- |
+| 🌱 **[Greenpath](https://github.com/theresa-e-dot/greenpath)** | Discover eco-friendly habits, track your carbon footprint and take on CO₂-reduction challenges with a community. | Rails 7, Stimulus, PostgreSQL |
+| 🏠 **[Friend-it](https://github.com/Marko-polo-code/Friend-It)** | Flat-sharing app for sharing your place with friends and friends of friends. | Rails, JavaScript, PostgreSQL |
+| 🤝 **[SkillWall](https://github.com/theresa-e-dot/SkillWall)** | A platform to share your skills and learn from others while getting things done. | Rails 7, Stimulus, PostgreSQL |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=marko-polo-code&show_icons=true&locale=en&layout=compact" alt="marko-polo-code" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=marko-polo-code&show_icons=true&locale=en" alt="marko-polo-code" /></p>
+### 💬 A bit more about me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=marko-polo-code&" alt="marko-polo-code" /></p>
+- 🌍 Trilingual: English, French and German
+- 🤝 Open to collaborating on open source and contributing to existing codebases
+- ⚽ Off the keyboard, I captain my local football team in Friedrichshain
+
+<div align="center">
+
+<sub>Values I work by: integrity · curiosity · continuous learning · humility · adaptability</sub>
+
+</div>
