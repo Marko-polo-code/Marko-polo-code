@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://media.giphy.com/media/O705KMKzMkVEvKh3Tz/giphy.gif" width="640" alt="Coding animation" />
+
 # Hi, I'm Mark 👋
 
 **Software Engineer · Berlin**
