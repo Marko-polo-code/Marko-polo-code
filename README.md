@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://media.giphy.com/media/O705KMKzMkVEvKh3Tz/giphy.gif" width="640" alt="Coding animation" />
-
-# Hi, I'm Mark 👋
-
-**Software Engineer · Berlin**
+<img src="./assets/header.svg" width="100%" alt="Mark Müller, Software Engineer in Berlin" />
 
 I moved into engineering from talent acquisition and business development, and I enjoy building products people actually use.<br/>
 Full-stack with JavaScript/TypeScript, React, Ruby on Rails and Node.js.
